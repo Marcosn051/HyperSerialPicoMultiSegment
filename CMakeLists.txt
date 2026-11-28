@@ -1,4 +1,4 @@
-if (NOT PICO_PROGRAM_MAIN_ENTRY)
+ if (NOT PICO_PROGRAM_MAIN_ENTRY)
 	# User configuration for HyperSerialPico section starts here
 
 	# Some boards, such as the first Adafruit revisions, may have trouble booting properly
@@ -16,10 +16,10 @@ if (NOT PICO_PROGRAM_MAIN_ENTRY)
 	set(OUTPUT_SPI_INTERFACE spi0)
 
 	# Use multi-segment, starting index of second led strip or OFF to disable
-	set(SECOND_SEGMENT_INDEX OFF)
+	set(SECOND_SEGMENT_INDEX 603)
 
 	# If multi-segment is used and it's reversed, set this option to ON to enable reversing
-	set(SECOND_SEGMENT_REVERSED OFF)
+	set(SECOND_SEGMENT_REVERSED ON)
 
 	# User configuration section ends here
 	# Usually you don't need to change anything below this section
